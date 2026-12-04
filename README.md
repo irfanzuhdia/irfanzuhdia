@@ -8,10 +8,12 @@ What I like about this work is the part between the code and the people. I sit w
 
 #### What I've built
 
-Most of my work is private because it runs on real company data. Here is what it covers, without the details that belong to the people who use it.
+Most of my work is private because it runs on real company data. Here is what it covers, without the details that belong to the people who use it. Screenshots with dummy data are on **[irfanzuhdia.github.io](https://irfanzuhdia.github.io)**.
 
 | Area | What it does | Built with |
 | --- | --- | --- |
+| **Daily report & ticketing** · [public](https://github.com/irfanzuhdia/daily-report-and-ticketing) | Daily reports, task board, projects and a ticket desk used every day by ~180 people, with role-based access and safe impersonation | Next.js 16, Bun, PostgreSQL, Google OAuth, PWA |
+| **HSE dashboard** · [public](https://github.com/irfanzuhdia/mdm-hse) | One-screen safety dashboard fed live from Google Sheets, for the office TV and the site supervisor's phone | Next.js, Google Sheets API, Recharts |
 | **ERP** | Modular monolith joining purchasing, sales, projects and finance in one place | Bun, Elysia, SvelteKit (Svelte 5), Drizzle, PostgreSQL |
 | **Payroll & payslips** | Salary runs, allowances and deductions, Indonesian income tax (PPh 21), payslip PDFs | TypeScript, PostgreSQL |
 | **Inventory** | Stock in and out across sites, as a web app and an offline-capable desktop app | TypeScript, SvelteKit, Tauri |
@@ -19,13 +21,6 @@ Most of my work is private because it runs on real company data. Here is what it
 | **Power-system diagnostics** | Reads COMTRADE oscillogram files from protection relays and suggests the likely cause of a disturbance with AI | Bun, TypeScript, LLM API |
 | **Company website & CMS** | Bilingual company profile with a page builder and content workflow | SvelteKit, PostgreSQL |
 | **Sales & e-commerce** | Sales dashboard for management; storefront connected to marketplaces | Next.js, SvelteKit |
-
-#### Public projects
-
-- **[daily-report-and-ticketing](https://github.com/irfanzuhdia/daily-report-and-ticketing)**: daily reports, tasks, projects and ticketing used every day by a 180-person company. Next.js 16, PostgreSQL, Google OAuth, role-based access with safe impersonation, PWA with push.
-- **[mdm-hse](https://github.com/irfanzuhdia/mdm-hse)**: one-screen HSE safety dashboard fed live from Google Sheets, made for an office TV and a phone at the site.
-
----
 
 #### Tools I reach for
 
@@ -47,5 +42,6 @@ Most of my work is private because it runs on real company data. Here is what it
 
 Open to freelance projects, collaboration and full-time roles.
 
+- Website: [irfanzuhdia.github.io](https://irfanzuhdia.github.io)
 - Email: [irfanzuhdiabdillah@gmail.com](mailto:irfanzuhdiabdillah@gmail.com)
 - LinkedIn: [irfanzuhdiabdillah](https://www.linkedin.com/in/irfanzuhdiabdillah)
