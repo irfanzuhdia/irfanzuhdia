@@ -22,7 +22,7 @@ Most of my work is private because it runs on real company data. Here is what it
 
 #### Public projects
 
-- **[daily-report-mdm](https://github.com/irfanzuhdia/daily-report-mdm)**: daily reports, tasks, projects and ticketing used every day by a 180-person company. Next.js 16, PostgreSQL, Google OAuth, role-based access with safe impersonation, PWA with push.
+- **[daily-report-and-ticketing](https://github.com/irfanzuhdia/daily-report-and-ticketing)**: daily reports, tasks, projects and ticketing used every day by a 180-person company. Next.js 16, PostgreSQL, Google OAuth, role-based access with safe impersonation, PWA with push.
 - **[mdm-hse](https://github.com/irfanzuhdia/mdm-hse)**: one-screen HSE safety dashboard fed live from Google Sheets, made for an office TV and a phone at the site.
 
 ---
