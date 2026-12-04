@@ -12,13 +12,13 @@ Most of my work is private because it runs on real company data. Here is what it
 
 | Area | What it does | Built with |
 | --- | --- | --- |
-| **Daily report & ticketing** · [public](https://github.com/irfanzuhdia/daily-report-and-ticketing) | Daily reports, task board, projects and a ticket desk used every day by ~180 people, with role-based access and safe impersonation | Next.js 16, Bun, PostgreSQL, Google OAuth, PWA |
+| **Daily report & ticketing** | Daily reports, task board, projects and a ticket desk used every day by ~180 people, with role-based access and safe impersonation | Next.js 16, Bun, PostgreSQL, Google OAuth, PWA |
+| **COMTRADE viewer** · [public](https://github.com/irfanzuhdia/comtrade-viewer) | Reads relay disturbance recordings in the browser: oscillogram, fault timing, symmetrical components and a rule-based first guess at the fault type | Bun, Next.js, TypeScript, IEEE C37.111 |
 | **HSE dashboard** · [public](https://github.com/irfanzuhdia/mdm-hse) | One-screen safety dashboard fed live from Google Sheets, for the office TV and the site supervisor's phone | Next.js, Google Sheets API, Recharts |
 | **ERP** | Modular monolith joining purchasing, sales, projects and finance in one place | Bun, Elysia, SvelteKit (Svelte 5), Drizzle, PostgreSQL |
 | **Payroll & payslips** | Salary runs, allowances and deductions, Indonesian income tax (PPh 21), payslip PDFs | TypeScript, PostgreSQL |
 | **Inventory** | Stock in and out across sites, as a web app and an offline-capable desktop app | TypeScript, SvelteKit, Tauri |
 | **Retail & POS** | Multi-tenant SaaS from goods received and pricing to sales and margin | TypeScript, PostgreSQL |
-| **Power-system diagnostics** | Reads COMTRADE oscillogram files from protection relays and suggests the likely cause of a disturbance with AI | Bun, TypeScript, LLM API |
 | **Company website & CMS** | Bilingual company profile with a page builder and content workflow | SvelteKit, PostgreSQL |
 | **Sales & e-commerce** | Sales dashboard for management; storefront connected to marketplaces | Next.js, SvelteKit |
 
