@@ -1,6 +1,6 @@
 ### Hi, I'm Irfan
 
-Software engineer in Indonesia. I build the internal systems a company actually runs on: ERP, accounting, payroll, inventory, reporting, and the dashboards management reads every morning.
+Software engineer in Indonesia. I build the internal systems a company actually runs on: ERP, payroll, inventory, reporting, and the dashboards management reads every morning.
 
 What I like about this work is the part between the code and the people. I sit with finance, HR and operations, learn how they really do the job (the spreadsheet, the WhatsApp group, the paper form), and turn that into software they would rather use than avoid.
 
@@ -13,7 +13,6 @@ Most of my work is private because it runs on real company data. Here is what it
 | Area | What it does | Built with |
 | --- | --- | --- |
 | **ERP** | Modular monolith joining purchasing, sales, projects and finance in one place | Bun, Elysia, SvelteKit (Svelte 5), Drizzle, PostgreSQL |
-| **Accounting** | Double-entry engine with journals, ledgers and financial statements, shipped as a desktop app | Go, Tauri 2 (Rust), SvelteKit |
 | **Payroll & payslips** | Salary runs, allowances and deductions, Indonesian income tax (PPh 21), payslip PDFs | TypeScript, PostgreSQL |
 | **Inventory** | Stock in and out across sites, as a web app and an offline-capable desktop app | TypeScript, SvelteKit, Tauri |
 | **Retail & POS** | Multi-tenant SaaS from goods received and pricing to sales and margin | TypeScript, PostgreSQL |
@@ -33,7 +32,6 @@ Most of my work is private because it runs on real company data. Here is what it
 - **Backend**: Go · Bun + Elysia · Node.js · Python
 - **Frontend**: SvelteKit / Svelte 5 · Next.js / React · Tailwind CSS
 - **Data**: PostgreSQL · Drizzle · Supabase · plain SQL when it is clearer
-- **Desktop**: Tauri (Rust)
 - **Delivery**: Docker · GitHub Actions · Vercel
 
 #### How I work
