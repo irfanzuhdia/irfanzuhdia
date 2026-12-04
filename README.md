@@ -47,3 +47,5 @@ Most of my work is private because it runs on real company data. Here is what it
 #### Get in touch
 
 Open to freelance projects, collaboration and full-time roles.
+
+- Email: [irfanzuhdiabdillah@gmail.com](mailto:irfanzuhdiabdillah@gmail.com)
