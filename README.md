@@ -32,6 +32,7 @@ Most of my work is private because it runs on real company data. Here is what it
 - **Backend**: Go · Bun + Elysia · Node.js · Python
 - **Frontend**: SvelteKit / Svelte 5 · Next.js / React · Tailwind CSS
 - **Data**: PostgreSQL · Drizzle · Supabase · plain SQL when it is clearer
+- **Desktop**: Tauri (Rust)
 - **Delivery**: Docker · GitHub Actions · Vercel
 
 #### How I work
@@ -47,3 +48,4 @@ Most of my work is private because it runs on real company data. Here is what it
 Open to freelance projects, collaboration and full-time roles.
 
 - Email: [irfanzuhdiabdillah@gmail.com](mailto:irfanzuhdiabdillah@gmail.com)
+- LinkedIn: [irfanzuhdiabdillah](https://www.linkedin.com/in/irfanzuhdiabdillah)
